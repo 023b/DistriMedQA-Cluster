@@ -1,1 +1,2 @@
 Iteration 0: Initial commit: Project structure and basic ZeroMQ REQ/REP setup
+Iteration 1: v0.1: Switched to PUSH/PULL architecture due to indefinite socket blocking
