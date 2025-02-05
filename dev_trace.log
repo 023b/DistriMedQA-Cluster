@@ -2,3 +2,4 @@ Iteration 0: Initial commit: Project structure and basic ZeroMQ REQ/REP setup
 Iteration 1: v0.1: Switched to PUSH/PULL architecture due to indefinite socket blocking
 Iteration 2: v0.2: Implemented dummy client logic with classification test
 Iteration 3: v0.3: Added server logic with wait loops to prevent message drops
+Iteration 4: v0.4: Formatted dummy CSV data for medical sequences
