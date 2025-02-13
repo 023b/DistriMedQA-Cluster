@@ -3,3 +3,4 @@ Iteration 1: v0.1: Switched to PUSH/PULL architecture due to indefinite socket b
 Iteration 2: v0.2: Implemented dummy client logic with classification test
 Iteration 3: v0.3: Added server logic with wait loops to prevent message drops
 Iteration 4: v0.4: Formatted dummy CSV data for medical sequences
+Iteration 5: v0.5: Added initial barebones dashboard in index.html
