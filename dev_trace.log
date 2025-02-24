@@ -5,3 +5,4 @@ Iteration 3: v0.3: Added server logic with wait loops to prevent message drops
 Iteration 4: v0.4: Formatted dummy CSV data for medical sequences
 Iteration 5: v0.5: Added initial barebones dashboard in index.html
 Iteration 6: v0.6: Migrated from classification pipeline to generative text structures
+Iteration 7: v0.7: Swapped DistilBERT for facebook/opt-1.3b to enable Q&A
