@@ -7,3 +7,4 @@ Iteration 5: v0.5: Added initial barebones dashboard in index.html
 Iteration 6: v0.6: Migrated from classification pipeline to generative text structures
 Iteration 7: v0.7: Swapped DistilBERT for facebook/opt-1.3b to enable Q&A
 Iteration 8: Reduced batch sizes to fix VRAM OOM errors
+Iteration 9: v0.8: Fixed OPT tokenizer crash by hacking eos_token into pad_token
