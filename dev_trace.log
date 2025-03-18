@@ -8,3 +8,4 @@ Iteration 6: v0.6: Migrated from classification pipeline to generative text stru
 Iteration 7: v0.7: Swapped DistilBERT for facebook/opt-1.3b to enable Q&A
 Iteration 8: Reduced batch sizes to fix VRAM OOM errors
 Iteration 9: v0.8: Fixed OPT tokenizer crash by hacking eos_token into pad_token
+Iteration 10: v0.9: Implemented DataCollatorForLanguageModeling for sequence prompts
