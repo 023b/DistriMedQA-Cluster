@@ -10,3 +10,4 @@ Iteration 8: Reduced batch sizes to fix VRAM OOM errors
 Iteration 9: v0.8: Fixed OPT tokenizer crash by hacking eos_token into pad_token
 Iteration 10: v0.9: Implemented DataCollatorForLanguageModeling for sequence prompts
 Iteration 11: v1.0: Real Distributed Training loop successful across all sockets
+Iteration 12: v1.1: Completed exact inference pipeline text-generation mapping
