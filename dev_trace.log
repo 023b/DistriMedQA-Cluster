@@ -12,3 +12,4 @@ Iteration 10: v0.9: Implemented DataCollatorForLanguageModeling for sequence pro
 Iteration 11: v1.0: Real Distributed Training loop successful across all sockets
 Iteration 12: v1.1: Completed exact inference pipeline text-generation mapping
 Iteration 13: v1.2: General UX polish on frontend UI and confidence scores
+Iteration 14: Final README and doc overhaul for 2025 release
